@@ -4,12 +4,15 @@
 **Responsável:** Bernardo Werner da Rocha  
 
 ---
+
 ### Introdução
 Este relatório apresenta a proposta de implementação de três ferramentas da Amazon Web Services (AWS) para a empresa Abstergo, que deseja se tornar um hub farmacêutico e revendedora de soluções para outras farmácias. O foco principal é a redução de custos operacionais e a criação de uma base escalável para prestação de serviços digitais.
+
 ---
 
 ### Descrição do Projeto
 O projeto foi dividido em três etapas, cada uma com foco em uma ferramenta específica da AWS. A seguir, são descritas as ferramentas, seus usos e os benefícios esperados.
+
 ---
 
 #### Etapa 1  
@@ -26,6 +29,7 @@ A Abstergo substituirá servidores físicos por instâncias do Amazon EC2 config
 
 **Principal ganho para a empresa:**  
 Infraestrutura flexível e econômica, capaz de atender múltiplas farmácias com alta disponibilidade e sem necessidade de grandes investimentos iniciais.
+
 ---
 
 #### Etapa 2  
@@ -42,6 +46,7 @@ A Abstergo utilizará o Amazon RDS para armazenar dados de estoque, vendas e pre
 
 **Principal ganho para a empresa:**  
 Base de dados segura e confiável, com baixo custo operacional e pronta para atender múltiplos clientes simultaneamente.
+
 ---
 
 #### Etapa 3  
